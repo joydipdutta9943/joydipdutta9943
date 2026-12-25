@@ -1,46 +1,51 @@
-# Hi, I'm Joydip Dutta
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Joydip Dutta, full-stack engineer" width="100%"></picture>
 
-Full-stack engineer with four years of experience in React, Node.js, TypeScript and PostgreSQL. I take manual work and risk out of finance, booking and website products, and I own features end to end.
+I take manual work and risk out of finance, booking and website products, and I own features end to end. Four years of experience in React, Node.js, TypeScript and PostgreSQL.
 
-I'm a Senior Software Development Engineer at **Gunpowder Innovations**, working remotely from West Bengal, India on planning software for UK financial advisers.
+Now a Senior Software Development Engineer at **Gunpowder Innovations**, working remotely from West Bengal, India.
 
-## What I've worked on
+<a href="https://www.linkedin.com/in/joydip-dutta-569428141/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img src="assets/contact-linkedin-light.svg" alt="LinkedIn"></picture></a> <a href="mailto:joydip.dutta9943@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img src="assets/contact-email-light.svg" alt="Email"></picture></a> <a href="https://leetcode.com/user9334TQ/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-leetcode-dark.svg"><img src="assets/contact-leetcode-light.svg" alt="LeetCode"></picture></a>
 
-**Gunpowder Innovations** (Jan 2026 – present)
+## Gunpowder Innovations
 
-- Built most of a React web app for UK financial advisers to compare pensions and plan clients' retirement.
-- Built AI investment suggestions with Google Gemini. Each one must pass fixed checks on products, cost and tax limits before it is used.
-- Added passkeys (fingerprint or face) and two-step sign-in to protect client records.
-- Rewrote the server from JavaScript to TypeScript in six weeks, using Bun and PostgreSQL.
+Planning software for UK financial advisers, Jan 2026 – present
 
-**The Internet Folks** (Jan 2023 – Dec 2025)
+<table>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-pensions-dark.svg"><img src="assets/seal-pensions-light.svg" alt="" width="60"></picture><br><sup>React</sup></td><td width="800"><b>Pension and retirement planning</b><br>Built most of a web app for advisers to compare pensions and plan clients' retirement.</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-ai-dark.svg"><img src="assets/seal-ai-light.svg" alt="" width="60"></picture><br><sup>Gemini</sup></td><td width="800"><b>AI investment suggestions</b><br>Built so that each one must pass fixed checks before it is used.</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-passkeys-dark.svg"><img src="assets/seal-passkeys-light.svg" alt="" width="60"></picture><br><sup>WebAuthn</sup></td><td width="800"><b>Safer sign-in</b><br>Added passkeys (fingerprint or face) and two-step sign-in to protect client records.</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-typescript-dark.svg"><img src="assets/seal-typescript-light.svg" alt="" width="60"></picture><br><sup>TypeScript</sup></td><td width="800"><b>Server rewrite</b><br>Moved the server from JavaScript to TypeScript in six weeks, using Bun and PostgreSQL.</td></tr>
+</table>
 
-- Automated refunds and vendor payouts for a booking site with Stripe, with checks against paying twice.
-- Built a drag-and-drop meeting board for construction teams in Next.js, and linked meetings to Outlook.
-- Added AI voiceovers to a product demo tool. On publish, only changed steps are voiced again.
+**How an AI suggestion gets checked**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-checks-dark.svg"><img src="assets/ai-checks-light.svg" alt="A client case goes to Google Gemini for a suggestion, then through fixed checks on products, cost and tax, then to the adviser to review. If the AI is too slow or fails a check, the adviser gets the standard suggestion." width="740"></picture>
+
+## The Internet Folks
+
+Software for websites, booking, finance, farming and construction, Jan 2023 – Dec 2025
+
+<table>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-payouts-dark.svg"><img src="assets/seal-payouts-light.svg" alt="" width="60"></picture><br><sup>Stripe</sup></td><td width="800"><b>Refunds and vendor payouts</b><br>Automated them for a booking site, with checks against paying twice.</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-board-dark.svg"><img src="assets/seal-board-light.svg" alt="" width="60"></picture><br><sup>Next.js</sup></td><td width="800"><b>Meeting board</b><br>Built a drag-and-drop board for construction teams, and linked meetings to Outlook.</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-voice-dark.svg"><img src="assets/seal-voice-light.svg" alt="" width="60"></picture><br><sup>ElevenLabs</sup></td><td width="800"><b>AI voiceovers</b><br>Added them to a product demo tool. On publish, only changed steps are voiced again.</td></tr>
+</table>
 
 ## Projects
 
-**Document question-and-answer app** ([backend](https://github.com/joydipdutta9943/RAG-System), [frontend](https://github.com/joydipdutta9943/RAG-System-FE))<br>
-A personal prototype: an AI chat that can search uploaded PDFs and pictures by meaning and answer from what it finds. Next.js, Bun, Google Gemini, MongoDB, Redis.
-
-**Business services website with online payments** (private code)<br>
-A services firm's website, customer accounts, checkout and invoices, built as the only developer. NestJS, Astro, PostgreSQL, Redis, PayPal.
-
-**Student support app for teachers** (demo, private code)<br>
-A mobile app that guides teachers when a student is struggling. Its crisis checklist works offline. Flutter, Bun, Express, PostgreSQL.
+<table>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-documents-dark.svg"><img src="assets/seal-documents-light.svg" alt="" width="60"></picture><br><sup>Prototype</sup></td><td width="800"><b>Document question-and-answer app</b><br>A personal project: an AI chat that can search uploaded PDFs and pictures by meaning and answer from what it finds.<br>Next.js, Bun, Google Gemini, MongoDB, Redis<br><a href="https://github.com/joydipdutta9943/RAG-System">Backend code</a> and <a href="https://github.com/joydipdutta9943/RAG-System-FE">frontend code</a></td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-website-dark.svg"><img src="assets/seal-website-light.svg" alt="" width="60"></picture><br><sup>Website</sup></td><td width="800"><b>Business services website with online payments</b><br>A services firm's website, customer accounts, checkout and invoices, built as the only developer.<br>NestJS, Astro, PostgreSQL, Redis, PayPal (private code)</td></tr>
+<tr><td width="88" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seal-students-dark.svg"><img src="assets/seal-students-light.svg" alt="" width="60"></picture><br><sup>Demo app</sup></td><td width="800"><b>Student support app for teachers</b><br>A mobile app that guides teachers when a student is struggling. Its crisis checklist works offline.<br>Flutter, Bun, Express, PostgreSQL (private code)</td></tr>
+</table>
 
 ## Skills
 
-| Area | Tools |
-|---|---|
-| Languages | TypeScript, JavaScript, SQL |
-| Frontend | React, Next.js, Astro, Tailwind CSS |
-| Backend | Node.js, Bun, Express, NestJS, REST APIs, GraphQL, Prisma |
-| Data | PostgreSQL, MongoDB, Redis, pgvector |
-| AI | Google Gemini, guardrails, structured output, RAG, evals |
-| Cloud and tools | Docker, Google Cloud, AWS (S3, SES), GitHub Actions, Claude Code |
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/joydip-dutta-569428141/) · [Email](mailto:joydip.dutta9943@gmail.com) · [LeetCode](https://leetcode.com/user9334TQ/)
+<table>
+<tr><td width="150"><b>Languages</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/typescript-dark.svg"><img src="assets/skills/typescript-light.svg" alt="TypeScript" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/javascript-dark.svg"><img src="assets/skills/javascript-light.svg" alt="JavaScript" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/sql-dark.svg"><img src="assets/skills/sql-light.svg" alt="SQL" width="88"></picture></td></tr>
+<tr><td width="150"><b>Frontend</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/react-dark.svg"><img src="assets/skills/react-light.svg" alt="React" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nextjs-dark.svg"><img src="assets/skills/nextjs-light.svg" alt="Next.js" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/astro-dark.svg"><img src="assets/skills/astro-light.svg" alt="Astro" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/tailwind-dark.svg"><img src="assets/skills/tailwind-light.svg" alt="Tailwind CSS" width="88"></picture></td></tr>
+<tr><td width="150"><b>Backend</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nodejs-dark.svg"><img src="assets/skills/nodejs-light.svg" alt="Node.js" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/bun-dark.svg"><img src="assets/skills/bun-light.svg" alt="Bun" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/express-dark.svg"><img src="assets/skills/express-light.svg" alt="Express" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nestjs-dark.svg"><img src="assets/skills/nestjs-light.svg" alt="NestJS" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/graphql-dark.svg"><img src="assets/skills/graphql-light.svg" alt="GraphQL" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/prisma-dark.svg"><img src="assets/skills/prisma-light.svg" alt="Prisma" width="88"></picture></td></tr>
+<tr><td width="150"><b>Data</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/postgresql-dark.svg"><img src="assets/skills/postgresql-light.svg" alt="PostgreSQL" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/mongodb-dark.svg"><img src="assets/skills/mongodb-light.svg" alt="MongoDB" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/redis-dark.svg"><img src="assets/skills/redis-light.svg" alt="Redis" width="88"></picture></td></tr>
+<tr><td width="150"><b>AI</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/gemini-dark.svg"><img src="assets/skills/gemini-light.svg" alt="Google Gemini" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/rag-dark.svg"><img src="assets/skills/rag-light.svg" alt="RAG" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/guardrails-dark.svg"><img src="assets/skills/guardrails-light.svg" alt="Guardrails" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/evals-dark.svg"><img src="assets/skills/evals-light.svg" alt="Evals" width="88"></picture></td></tr>
+<tr><td width="150"><b>Cloud and tools</b></td><td width="740"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/docker-dark.svg"><img src="assets/skills/docker-light.svg" alt="Docker" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/gcloud-dark.svg"><img src="assets/skills/gcloud-light.svg" alt="Google Cloud" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/aws-dark.svg"><img src="assets/skills/aws-light.svg" alt="AWS" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/actions-dark.svg"><img src="assets/skills/actions-light.svg" alt="GitHub Actions" width="88"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/claude-dark.svg"><img src="assets/skills/claude-light.svg" alt="Claude Code" width="88"></picture></td></tr>
+</table>

@@ -1,177 +1,46 @@
-# 👋 Hi, I'm Joydip Dutta
+# Hi, I'm Joydip Dutta
 
-## 🚀 About Me  
-I'm a passionate **Software Development Engineer** with over two years of experience building robust, scalable, and intelligent software solutions. My expertise lies in **full-stack development** with a strong focus on architecting and optimizing **AI-driven systems**. I thrive on solving complex technical challenges and leveraging **cutting-edge technologies** to deliver impactful products.
+Full-stack engineer with four years of experience in React, Node.js, TypeScript and PostgreSQL. I take manual work and risk out of finance, booking and website products, and I own features end to end.
 
----
+I'm a Senior Software Development Engineer at **Gunpowder Innovations**, working remotely from West Bengal, India on planning software for UK financial advisers.
 
-## 🛠️ Tech Stack & Expertise  
+## What I've worked on
 
-### AI/ML & Search  
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=flat&logo=chainlink&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+**Gunpowder Innovations** (Jan 2026 – present)
 
-**Skills**: LLM APIs · RAG Systems · Vector Databases · Semantic Search
+- Built most of a React web app for UK financial advisers to compare pensions and plan clients' retirement.
+- Built AI investment suggestions with Google Gemini. Each one must pass fixed checks on products, cost and tax limits before it is used.
+- Added passkeys (fingerprint or face) and two-step sign-in to protect client records.
+- Rewrote the server from JavaScript to TypeScript in six weeks, using Bun and PostgreSQL.
 
-### Programming Languages  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Golang](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+**The Internet Folks** (Jan 2023 – Dec 2025)
 
-### Full Stack Development  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
+- Automated refunds and vendor payouts for a booking site with Stripe, with checks against paying twice.
+- Built a drag-and-drop meeting board for construction teams in Next.js, and linked meetings to Outlook.
+- Added AI voiceovers to a product demo tool. On publish, only changed steps are voiced again.
 
-### Databases & Caching  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+## Projects
 
-**Tools**: Mongoose · DynamoDB · Vector Stores
+**Document question-and-answer app** ([backend](https://github.com/joydipdutta9943/RAG-System), [frontend](https://github.com/joydipdutta9943/RAG-System-FE))<br>
+A personal prototype: an AI chat that can search uploaded PDFs and pictures by meaning and answer from what it finds. Next.js, Bun, Google Gemini, MongoDB, Redis.
 
-### Cloud & DevOps  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**Business services website with online payments** (private code)<br>
+A services firm's website, customer accounts, checkout and invoices, built as the only developer. NestJS, Astro, PostgreSQL, Redis, PayPal.
 
----
+**Student support app for teachers** (demo, private code)<br>
+A mobile app that guides teachers when a student is struggling. Its crisis checklist works offline. Flutter, Bun, Express, PostgreSQL.
 
-## 🧠 Featured Project: Enhanced RAG System  
+## Skills
 
-### **[📂 RAG System](https://github.com/joydipdutta9943/RAG-System)**  
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript, SQL |
+| Frontend | React, Next.js, Astro, Tailwind CSS |
+| Backend | Node.js, Bun, Express, NestJS, REST APIs, GraphQL, Prisma |
+| Data | PostgreSQL, MongoDB, Redis, pgvector |
+| AI | Google Gemini, guardrails, structured output, RAG, evals |
+| Cloud and tools | Docker, Google Cloud, AWS (S3, SES), GitHub Actions, Claude Code |
 
-A **production-ready, multi-modal Retrieval-Augmented Generation (RAG)** system that demonstrates enterprise-grade architecture combining **AI processing**, **real-time features**, and **scalable full-stack engineering**.
+## Contact
 
-![RAG System Architecture](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
-
----
-
-### ✨ What It Does
-
-This system transforms how users interact with documents by combining **intelligent document processing** with **AI-powered search capabilities**. It handles everything from uploading and parsing multi-format documents to providing semantic search results with AI-generated insights—all in real-time.
-
-#### 🔹 Core Features
-
-- **Multi-Modal Document Processing**: Automatically extracts, analyzes, and indexes content from PDFs, images, and text files with OCR support
-- **AI-Powered Semantic Search**: Uses LangChain and vector embeddings to understand context and deliver highly relevant search results
-- **Real-Time Collaboration**: WebSocket-powered live updates for document processing status and system notifications
-- **Enterprise Security**: JWT authentication, role-based access control, and secure session management
-- **Analytics Dashboard**: Comprehensive insights into usage patterns, search performance, and system metrics
-
----
-
-### 🏗️ Technical Architecture
-
-```
-┌─────────────────┐      ┌──────────────────┐      ┌─────────────────┐
-│   Next.js 15    │◄────►│   Node.js API    │◄────►│   MongoDB       │
-│   Frontend      │      │   + WebSockets   │      │   + Prisma      │
-└─────────────────┘      └──────────────────┘      └─────────────────┘
-                                  │                          │
-                                  │                          │
-                         ┌────────▼──────────┐      ┌────────▼─────────┐
-                         │  Redis Cache      │      │  Vector Store    │
-                         └───────────────────┘      └──────────────────┘
-                                  │
-                         ┌────────▼──────────┐
-                         │    LangChain      │
-                         │  + Google Gemini  │
-                         │  + Hugging Face   │
-                         └───────────────────┘
-```
-
----
-
-### 💻 Tech Stack
-
-#### **Frontend**
-- **Next.js 15**: App Router with React Server Components for optimal performance
-- **TypeScript**: Full type safety and enhanced developer experience
-- **TailwindCSS + Shadcn UI**: Modern, responsive UI components
-
-#### **Backend**
-- **Node.js + Express**: RESTful API with WebSocket support for real-time features
-- **Bun Runtime**: Ultra-fast JavaScript runtime (v1.2.16+)
-- **Prisma ORM**: Type-safe database operations with MongoDB
-
-#### **AI & Data Layer**
-- **LangChain**: Orchestrates LLM workflows and RAG pipelines
-- **Google Gemini API**: Advanced language understanding and generation
-- **Hugging Face Models**: Open-source embeddings for semantic search
-- **Vector Store**: Efficient similarity search and retrieval
-- **Redis**: High-performance caching and session management
-
-#### **DevOps**
-- **Docker + Docker Compose**: Containerized deployment for consistency
-- **Biome + Prettier**: Automated code quality and formatting
-
----
-
-### 🎯 Why This Project Stands Out
-
-- ✅ **Production-Grade Architecture**: Designed for scalability with efficient caching, error handling, and monitoring
-- ✅ **Modern AI Stack**: Leverages LangChain for flexible LLM orchestration and RAG implementation
-- ✅ **Real-World Application**: Solves actual enterprise problems in knowledge management and document search
-- ✅ **Developer-Friendly**: Well-documented, type-safe codebase that's easy to understand and extend
-- ✅ **Full-Stack Mastery**: Demonstrates expertise across frontend, backend, databases, and AI integration
-
----
-
-### 🚀 Quick Start
-
-```bash
-# Clone and setup
-git clone https://github.com/joydipdutta9943/RAG-System
-cd Enhanced-RAG-System
-
-# Install dependencies
-bun install
-
-# Configure environment
-cp .env.example .env
-
-# Initialize database
-bun run db:generate
-bun run db:push
-
-# Start development
-bun run dev
-```
-
----
-
-## 💼 Professional Experience Highlights
-
-- 🔧 **3+ years** of professional software development experience
-- 🏗️ Architected and deployed **scalable microservices** on AWS
-- 🤖 Built **AI-powered features** using LangChain, LLMs, and vector databases
-- 📊 Optimized **database performance** reducing query latency by 60%
-- 🚀 Led **full-stack development** of enterprise applications serving thousands of users
-
----
-
-## 📫 Let's Connect!
-
-I'm always interested in collaborating on exciting projects or discussing technology!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joydip-dutta-569428141/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joydip.dutta9943@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joydipdutta9943)
-
----
-
-<div align="center">
-
-### 🌟 If you find my work interesting, consider starring my repositories!
-
-**"Building the future, one commit at a time."** 💻✨
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/joydip-dutta-569428141/) · [Email](mailto:joydip.dutta9943@gmail.com) · [LeetCode](https://leetcode.com/user9334TQ/)
